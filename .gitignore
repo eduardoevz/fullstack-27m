@@ -35,3 +35,5 @@ logs/*.txt
 !benchmarks/v1_domain_loss.json
 !benchmarks/fim_eval*.json
 !benchmarks/v2_*.json
+/release/
+/logs/

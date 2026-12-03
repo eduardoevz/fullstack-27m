@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Nexora fullstack-27m v2 Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D14"/>
+      <stop offset="55%" stop-color="#0D131F"/>
+      <stop offset="100%" stop-color="#111927"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#22C55E" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0D131F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0.12"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2435" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" fill="none" stroke="#223047" stroke-width="1.5"/>
+
+  <!-- Left Code Accent Bar -->
+  <rect x="44" y="48" width="4" height="224" rx="2" fill="#38BDF8"/>
+
+  <!-- Eyebrow -->
+  <text x="68" y="72" fill="#38BDF8" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="2.4">FULL-STACK CODE LLM · 100 % FROM SCRATCH ON CPU</text>
+
+  <!-- Title -->
+  <text x="66" y="138" fill="#F1F5F9" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.4">Nexora</text>
+
+  <!-- Version Pill -->
+  <rect x="292" y="98" width="174" height="32" rx="16" fill="#0F2636" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="379" y="119" text-anchor="middle" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="600">fullstack-27m v2</text>
+
+  <!-- Subtitle -->
+  <text x="68" y="176" fill="#94A3B8" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="19">Modelo causal de código Full Stack (JS / TS / React / Next / Nest / FastAPI)</text>
+  <text x="68" y="203" fill="#E2E8F0" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="19" font-weight="600">con autocompletado, relleno en el cursor (FIM) e IDE web cero dependencias.</text>
+
+  <!-- Divider -->
+  <rect x="68" y="224" width="668" height="1.5" fill="url(#accentLine)"/>
+
+  <!-- Metrics Strip -->
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="13">
+    <rect x="68" y="242" width="134" height="32" rx="7" fill="#131B29" stroke="#263449"/>
+    <text x="135" y="263" text-anchor="middle" fill="#E2E8F0"><tspan fill="#38BDF8" font-weight="700">20.45M</tspan> params</text>
+
+    <rect x="214" y="242" width="144" height="32" rx="7" fill="#131B29" stroke="#263449"/>
+    <text x="286" y="263" text-anchor="middle" fill="#E2E8F0"><tspan fill="#38BDF8" font-weight="700">~1.1B</tspan> tokens</text>
+
+    <rect x="370" y="242" width="136" height="32" rx="7" fill="#131B29" stroke="#263449"/>
+    <text x="438" y="263" text-anchor="middle" fill="#E2E8F0"><tspan fill="#22C55E" font-weight="700">72 %</tspan> sintaxis</text>
+
+    <rect x="518" y="242" width="136" height="32" rx="7" fill="#131B29" stroke="#263449"/>
+    <text x="586" y="263" text-anchor="middle" fill="#E2E8F0"><tspan fill="#38BDF8" font-weight="700">104</tspan> tok/s CPU</text>
+
+    <rect x="666" y="242" width="128" height="32" rx="7" fill="#131B29" stroke="#263449"/>
+    <text x="730" y="263" text-anchor="middle" fill="#E2E8F0"><tspan fill="#22C55E" font-weight="700">356</tspan> pytest</text>
+  </g>
+
+  <!-- Right Side Code Editor FIM Motif -->
+  <g transform="translate(838, 42)">
+    <rect x="0" y="0" width="318" height="236" rx="12" fill="#0A0E16" stroke="#24334A" stroke-width="1.2"/>
+    <rect x="0" y="0" width="318" height="30" rx="12" fill="#131B29"/>
+    <rect x="0" y="18" width="318" height="12" fill="#131B29"/>
+    <circle cx="18" cy="15" r="4.5" fill="#EF4444" opacity="0.8"/>
+    <circle cx="34" cy="15" r="4.5" fill="#F59E0B" opacity="0.8"/>
+    <circle cx="50" cy="15" r="4.5" fill="#22C55E" opacity="0.8"/>
+    <text x="159" y="19" text-anchor="middle" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">nexora · app.tsx (FIM)</text>
+
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="11.5">
+      <text x="16" y="54" fill="#64748B">1</text>
+      <text x="36" y="54" fill="#7DD3FC">export</text>
+      <text x="84" y="54" fill="#C084FC">async function</text>
+      <text x="188" y="54" fill="#E2E8F0">GET() {</text>
+
+      <text x="16" y="76" fill="#64748B">2</text>
+      <text x="48" y="76" fill="#94A3B8">const res = await fetch(url);</text>
+
+      <!-- Highlighted FIM insertion block -->
+      <rect x="34" y="88" width="270" height="44" rx="5" fill="#0F2922" stroke="#22C55E" stroke-width="0.9" stroke-dasharray="3,2"/>
+      <text x="16" y="106" fill="#22C55E">3</text>
+      <text x="46" y="106" fill="#4ADE80">&lt;|fim_middle|&gt; return NextResponse</text>
+      <text x="16" y="124" fill="#22C55E">4</text>
+      <text x="54" y="124" fill="#86EFAC">.json(await res.json());</text>
+
+      <text x="16" y="150" fill="#64748B">5</text>
+      <text x="36" y="150" fill="#E2E8F0">}</text>
+    </g>
+
+    <!-- Footer status bar -->
+    <rect x="14" y="172" width="290" height="50" rx="7" fill="#131B29" stroke="#223047"/>
+    <text x="26" y="192" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600">Llama-style · 8L · d=384 · 6H · RoPE</text>
+    <text x="26" y="210" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="10">FP32 AVX-512 · KV-Cache 9x · 82 MB .pt</text>
+  </g>
+</svg>
